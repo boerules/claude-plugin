@@ -1,0 +1,8 @@
+{
+  "name": "boe",
+  "version": "0.1.0",
+  "description": "Register and run BOE rulesets for scoring, eligibility, risk, pricing and other rule decisions. Bundles the BOE skill and the BOE MCP server.",
+  "author": { "name": "BOE" },
+  "homepage": "https://docs.boerules.com/agents/mcp-server",
+  "keywords": ["business-rule-engine", "rules", "scoring", "eligibility", "mcp"]
+}

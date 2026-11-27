@@ -1,0 +1,12 @@
+{
+  "name": "boe",
+  "owner": { "name": "BOE" },
+  "description": "The BOE plugin for Claude Code: the BOE skill and the BOE MCP server.",
+  "plugins": [
+    {
+      "name": "boe",
+      "source": "./",
+      "description": "Register and run BOE rulesets for scoring, eligibility, risk, pricing and other rule decisions. Bundles the BOE skill and the BOE MCP server."
+    }
+  ]
+}
