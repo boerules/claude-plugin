@@ -11,7 +11,7 @@ Run these two commands in Claude Code.
 
 ```
 /plugin marketplace add boerules/claude-plugin
-/plugin install boe@boe
+/plugin install boe@boerules
 ```
 
 The first command adds this repository as the `boe` marketplace. The second installs the `boe` plugin from it.
