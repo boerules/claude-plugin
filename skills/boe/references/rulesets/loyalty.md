@@ -17,7 +17,7 @@ How many points does this purchase earn?
       "baseRate": 4,
       "conditions": [["greaterThan", "$purchase.amount", 10]]
     },
-    { "id": "base", "baseRate": 1 }
+    { "id": "base", "name": "Base earn rate", "baseRate": 1 }
   ]
 }
 ```

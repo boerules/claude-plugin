@@ -12,12 +12,14 @@ Which rule in an ordered list fires first?
   "rules": [
     {
       "id": "flag-large-order",
+      "name": "Flag large order",
       "salience": 10,
       "inputs": [{ "name": "o", "type": "order", "where": ["greaterThan", "$o.total", 500] }],
       "then": [{ "set": { "$o.status": "review" } }, { "halt": true }]
     },
     {
       "id": "drop-empty-order",
+      "name": "Drop empty order",
       "inputs": [{ "name": "o", "type": "order" }],
       "when": ["equals", "$o.total", 0],
       "then": { "retract": "$o" }

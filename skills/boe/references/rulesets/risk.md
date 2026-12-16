@@ -14,6 +14,7 @@ How risky is each entity, rolled up through a taxonomy?
   "rules": [
     {
       "id": "assess",
+      "name": "Assess brand risk",
       "inputs": [{ "name": "brand", "type": "Brand" }],
       "credibility": "authoritative",
       "then": { "risk": "$brand.assessedRisk", "confidence": 0.9 }

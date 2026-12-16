@@ -18,9 +18,9 @@ Required: `rulesetDefinition`, one JSON object holding `id` and `mode`. `referen
     "mode": "scoring",
     "config": { "strategies": ["weighted-percent"] },
     "rules": [
-      { "id": "no-missed-payments", "inputs": [{ "name": "app", "type": "Applicant", "where": ["equals", "$app.missedPayments", 0] }],
+      { "id": "no-missed-payments", "name": "No missed payments", "inputs": [{ "name": "app", "type": "Applicant", "where": ["equals", "$app.missedPayments", 0] }],
         "then": { "score": 100, "weight": 0.6 } },
-      { "id": "low-debt-ratio", "inputs": [{ "name": "app", "type": "Applicant", "where": ["lessThan", "$app.debtRatio", 0.3] }],
+      { "id": "low-debt-ratio", "name": "Low debt ratio", "inputs": [{ "name": "app", "type": "Applicant", "where": ["lessThan", "$app.debtRatio", 0.3] }],
         "then": { "score": 100, "weight": 0.4 } }
     ]
   }

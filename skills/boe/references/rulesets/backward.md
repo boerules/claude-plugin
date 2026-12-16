@@ -10,10 +10,10 @@ Can this goal be proven from the facts, and through which rules?
   "name": "Customer discount eligibility",
   "mode": "backward",
   "rules": [
-    { "id": "premium-discount", "inputs": [{ "name": "customer", "type": "Customer" }],
+    { "id": "premium-discount", "name": "Premium discount", "inputs": [{ "name": "customer", "type": "Customer" }],
       "when": ["and", ["equals", "$customer.tier", "platinum"], ["greaterThan", "$customer.totalSpent", 10000]],
       "prove": "eligible-for-premium-discount" },
-    { "id": "basic-discount", "inputs": [{ "name": "customer", "type": "Customer" }],
+    { "id": "basic-discount", "name": "Basic discount", "inputs": [{ "name": "customer", "type": "Customer" }],
       "when": ["equals", "$customer.registered", true],
       "prove": "eligible-for-basic-discount" }
   ]

@@ -12,10 +12,10 @@ What one score do several member models agree on?
   "config": { "strategy": "weighted-average" },
   "members": [
     { "id": "revenue", "name": "Revenue model", "weight": 0.6, "ruleset": { "id": "revenue-model", "mode": "scoring", "rules": [
-      { "id": "revenue-score", "inputs": [{ "name": "v", "type": "Vendor" }], "then": { "score": ["multiply", 1, "$v.revenue"] } }
+      { "id": "revenue-score", "name": "Revenue score", "inputs": [{ "name": "v", "type": "Vendor" }], "then": { "score": ["multiply", 1, "$v.revenue"] } }
     ] } },
     { "id": "risk", "name": "Risk model", "weight": 0.4, "ruleset": { "id": "risk-model", "mode": "scoring", "rules": [
-      { "id": "risk-score", "inputs": [{ "name": "v", "type": "Vendor" }], "then": { "score": ["multiply", 1, "$v.risk"] } }
+      { "id": "risk-score", "name": "Risk score", "inputs": [{ "name": "v", "type": "Vendor" }], "then": { "score": ["multiply", 1, "$v.risk"] } }
     ] } }
   ]
 }

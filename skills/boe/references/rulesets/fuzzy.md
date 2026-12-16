@@ -20,8 +20,8 @@ What output follows from inputs that are partly true?
     ] }
   ],
   "rules": [
-    { "id": "idle-few", "inputs": [{ "name": "q", "type": "Queue" }], "when": ["is", "$q.load", "load.idle"], "then": "workers.few" },
-    { "id": "busy-many", "inputs": [{ "name": "q", "type": "Queue" }], "when": ["is", "$q.load", "load.busy"], "then": "workers.many" }
+    { "id": "idle-few", "name": "Idle queue needs few workers", "inputs": [{ "name": "q", "type": "Queue" }], "when": ["is", "$q.load", "load.idle"], "then": "workers.few" },
+    { "id": "busy-many", "name": "Busy queue needs many workers", "inputs": [{ "name": "q", "type": "Queue" }], "when": ["is", "$q.load", "load.busy"], "then": "workers.many" }
   ]
 }
 ```

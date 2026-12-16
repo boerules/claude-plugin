@@ -10,7 +10,7 @@ What does this order cost under this pricing model?
   "mode": "pricing",
   "scenarios": { "definitions": { "std": { "name": "Standard", "isDefault": true } } },
   "rules": [
-    { "id": "seat-pricing", "pricing": { "mode": "package", "components": [
+    { "id": "seat-pricing", "name": "Seat pricing", "pricing": { "mode": "package", "components": [
       { "sku": "seats", "name": "Team Seats", "attributes": {}, "unit": "seats",
         "scenarioValues": { "std": { "seats": 25 } }, "quantity": "$seats",
         "pricing": { "mode": "flat", "pricePerUnit": 12 } }

@@ -14,7 +14,7 @@ How does a score vary when its inputs are uncertain?
   "name": "Uncertain income score",
   "mode": "q-evaluate",
   "innerRuleset": { "id": "income-score", "name": "Income score", "mode": "scoring", "config": { "strategies": ["raw"] }, "rules": [
-    { "id": "pass-income", "inputs": [{ "name": "p", "type": "Probe" }], "when": ["exists", "$p.x"], "then": { "score": ["multiply", "$p.x", 1] } }
+    { "id": "pass-income", "name": "Pass on income", "inputs": [{ "name": "p", "type": "Probe" }], "when": ["exists", "$p.x"], "then": { "score": ["multiply", "$p.x", 1] } }
   ] },
   "uncertainInputs": [{ "type": "Probe", "field": "x", "distribution": { "type": "normal", "mean": 100, "stdDev": 15 } }],
   "extractedOutputs": [{ "name": "x", "innerResultPath": "totalScore" }],

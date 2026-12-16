@@ -11,8 +11,8 @@ Is this subject permitted to take this action on this resource?
   "mode": "policy",
   "config": { "strategy": "deny-overrides", "defaultEffect": "deny" },
   "policies": [
-    { "id": "p-permit-read", "priority": 50, "effect": "permit", "target": ["equals", "$action.value", "read"] },
-    { "id": "p-deny-lowclear", "priority": 40, "effect": "deny", "target": ["lessThan", "$subject.clearance", 3] }
+    { "id": "p-permit-read", "name": "Permit read", "priority": 50, "effect": "permit", "target": ["equals", "$action.value", "read"] },
+    { "id": "p-deny-lowclear", "name": "Deny low clearance", "priority": 40, "effect": "deny", "target": ["lessThan", "$subject.clearance", 3] }
   ]
 }
 ```

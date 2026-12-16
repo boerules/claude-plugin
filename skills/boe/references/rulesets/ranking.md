@@ -18,6 +18,7 @@ How do these entities rank against each other?
     "rules": [
       {
         "id": "rating-points",
+        "name": "Rating points",
         "inputs": [{ "name": "v", "type": "Vendor" }],
         "then": { "score": ["multiply", "$v.rating", 1] }
       }

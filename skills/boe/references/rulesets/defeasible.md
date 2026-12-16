@@ -11,9 +11,9 @@ What follows when rules conflict and some defeat others?
   "mode": "defeasible",
   "config": { "aggregation": "average", "threshold": 0.5, "conflictResolution": "specificity" },
   "rules": [
-    { "id": "penguins-do-not-fly", "inputs": [{ "name": "a", "type": "Animal" }],
+    { "id": "penguins-do-not-fly", "name": "Penguins do not fly", "inputs": [{ "name": "a", "type": "Animal" }],
       "when": ["equals", "$a.penguin", true], "conclude": { "not": "flies" }, "strength": "strict" },
-    { "id": "birds-fly", "inputs": [{ "name": "a", "type": "Animal" }],
+    { "id": "birds-fly", "name": "Birds fly", "inputs": [{ "name": "a", "type": "Animal" }],
       "when": ["equals", "$a.bird", true], "conclude": "flies", "credibility": 0.9 }
   ]
 }

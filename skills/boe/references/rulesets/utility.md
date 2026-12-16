@@ -13,9 +13,9 @@ Which alternative scores best across weighted criteria?
   "criteria": [{ "id": "compensation", "name": "Compensation", "weight": 0.6, "direction": "maximize" },
     { "id": "commute", "name": "Commute", "weight": 0.4, "direction": "minimize" }],
   "rules": [
-    { "id": "calc-comp", "criterion": "compensation", "inputs": [{ "name": "offer", "type": "Offer" }],
+    { "id": "calc-comp", "name": "Compensation", "criterion": "compensation", "inputs": [{ "name": "offer", "type": "Offer" }],
       "compute": ["multiply", 1, "$offer.salary"] },
-    { "id": "calc-commute", "criterion": "commute", "inputs": [{ "name": "offer", "type": "Offer" }],
+    { "id": "calc-commute", "name": "Commute", "criterion": "commute", "inputs": [{ "name": "offer", "type": "Offer" }],
       "compute": ["multiply", 1, "$offer.commute"] }
   ]
 }

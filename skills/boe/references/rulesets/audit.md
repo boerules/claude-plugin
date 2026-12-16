@@ -10,9 +10,9 @@ How compliant is this subject against a list of requirements?
   "name": "Account controls",
   "mode": "audit",
   "requirements": [
-    { "id": "region-allowed", "inputs": [{ "name": "acct", "type": "Account" }],
+    { "id": "region-allowed", "name": "Region is allowed", "inputs": [{ "name": "acct", "type": "Account" }],
       "when": ["in", "$acct.region", ["us-east", "eu-west"]] },
-    { "id": "sso", "severity": "critical", "category": "identity", "inputs": [{ "name": "acct", "type": "Account" }],
+    { "id": "sso", "name": "SSO is on", "severity": "critical", "category": "identity", "inputs": [{ "name": "acct", "type": "Account" }],
       "when": ["equals", "$acct.sso", true], "notApplicableWhen": ["equals", "$acct.tier", "free"],
       "remediation": "Enable SSO" }
   ]
