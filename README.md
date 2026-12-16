@@ -14,7 +14,15 @@ Run these two commands in Claude Code.
 /plugin install boe@boerules
 ```
 
-The first command adds this repository as the `boe` marketplace. The second installs the `boe` plugin from it.
+The first command adds this repository as the `boerules` marketplace. The second installs the `boe` plugin from it.
+
+The marketplace was first named `boe`. A marketplace added under that name keeps it. Remove it and add it again.
+
+```
+/plugin marketplace remove boe
+/plugin marketplace add boerules/claude-plugin
+/plugin install boe@boerules
+```
 
 ## Set your API key
 
